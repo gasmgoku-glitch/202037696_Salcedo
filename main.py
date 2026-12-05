@@ -3,15 +3,18 @@
 # Tarea 5: Sustentacion Critica del Proyecto de Automatizacion 
 # Autor: Gustavo Salcedo Mercado
 
+"""Punto de entrada del Nodo de Gestión Energética Solar Fotovoltaica."""
+
 import sys
+
 from modulo_baterias.control_baterias import ejecutar_simulacion_baterias
 from modulo_phocos.consulta_phocos import ejecutar_consulta_interactiva
 
 
 def mostrar_menu():
-    """Despliega el menú principal de selección de submódulos."""
+    """Despliega el menú principal de selección de módulos."""
     print("=" * 70)
-    print("   SUSTENTACION CRITICA DEL PROYECTO DE AUTOMATIZACION ")
+    print("   NODO DE GESTIÓN ENERGÉTICA SOLAR FOTOVOLTAICA - UNAD")
     print("   Autor: Gustavo Salcedo Mercado")
     print("=" * 70)
     print("1. Ejecutar Monitoreo de Baterías 24V (INA219 - Tarea 2)")
@@ -21,7 +24,7 @@ def mostrar_menu():
 
 
 def main():
-    """Función principal que coordina la ejecución de los módulos."""
+    """Coordina la ejecución de los módulos según la opción elegida."""
     while True:
         mostrar_menu()
         opcion = input("Seleccione una opción (1-3): ").strip()
